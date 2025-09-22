@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GIRONA 96 — Comunitat de Propietaris</title>
+  <meta name="description" content="Web de la Comunitat de Propietaris Girona 96. Informació, certificacions, projectes i contacte." />
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    :root{
+      --paper:#ffffff; --ink:#0e0e10; --muted:#6b7280; --line:#e5e7eb; --accent:#0ea5e9; --accent-ink:#ffffff; --radius:14px
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+    .container{width:min(1140px,92%);margin:0 auto}
+    a{color:inherit}
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.4px}
+    .logo-mark{width:28px;height:28px;border-radius:8px;background:var(--accent)}
+    .links{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .links a{color:#1f2937;text-decoration:none;font-size:14px}
+    .btn{appearance:none;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);padding:10px 14px;border-radius:999px;font-weight:700;text-decoration:none;transition:.15s transform ease, .15s background ease}
+    .btn:hover{transform:translateY(-1px);}
+    .btn.ghost{background:transparent;color:var(--accent);}
+    .hero{position:relative;color:#fff}
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.35)), url('/images/edifici.jpg" id="hero-img"') center/cover no-repeat;}
+    .hero > .container{position:relative;z-index:1;padding:88px 0 72px}
+    .hero h1{font-size:clamp(34px,6vw,56px);line-height:1.02;margin:0 0 10px;font-weight:900;letter-spacing:-.5px}
+    .hero p.lead{color:#eef2f7;max-width:62ch}
+    .hero .cta{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+    .notices{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+    .ticker{display:flex;gap:24px;overflow:auto;scrollbar-width:none;padding:10px 0}
+    .badge{display:inline-block;border:1px solid color-mix(in srgb, var(--accent) 25%, var(--line));border-radius:999px;padding:4px 10px;font-size:12px;background:color-mix(in srgb, var(--accent) 12%, #f8fafc);color:#0b5568;margin-right:8px}
+    section{padding:56px 0;border-bottom:1px solid var(--line)}
+    h2{font-size:clamp(22px,3vw,30px);margin:0 0 18px;font-weight:900}
+    .macro{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;margin:20px 0}
+    .macro .img{aspect-ratio:16/10;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#f8fafc;display:grid;place-items:center;color:#64748b}
+    .macro .img img{width:100%;height:100%;object-fit:cover}
+    .meta{color:var(--muted);font-size:13px}
+    @media (max-width:900px){.macro{grid-template-columns:1fr}}
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(12,1fr)}
+    .col-3{grid-column:span 3}.col-4{grid-column:span 4}.col-6{grid-column:span 6}.col-8{grid-column:span 8}.col-12{grid-column:1/-1}
+    @media(max-width:900px){.col-3,.col-4,.col-6,.col-8{grid-column:1/-1}}
+    .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+    .card h3{margin:0 0 8px;font-size:18px}
+    footer{padding:40px 0 64px;color:#6b7280;font-size:14px}
+    footer .cols{display:grid;gap:16px;grid-template-columns:2fr 1fr 1fr}
+    @media(max-width:900px){footer .cols{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#"><span class="logo-mark"></span><span>GIRONA 96</span></a>
+      <div class="links">
+        <a href="#historia">Història</a>
+        <a href="#comercos">Comerços</a>
+        <a href="#contacte">Contacte</a>
+        <a href="#ubicacio">Ubicació</a>
+        <a href="#certificacions">Certificacions</a>
+        <a href="#projectes">Projectes</a>
+        <a href="#meteo">Meteo</a>
+        <a class="btn" href="https://drive.girona96.cat/" target="_blank" rel="noopener">INTRANET</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="inici">
+    <div class="container">
+      <h1>Comunitat de Propietaris · Girona 96</h1>
+      <p class="lead">Web oficial amb informació clau de la finca: certificacions, projectes d’urbanisme, comerç local i dades de contacte.</p>
+      <div class="cta">
+        <a class="btn" href="#projectes">Projectes</a>
+        <a class="btn ghost" href="#certificacions">Certificacions</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="notices">
+    <div class="container">
+      <div class="ticker">
+        <div><span class="badge">AVÍS</span> Reunió extraordinària 16 de setembre de 2025</div>
+        <div><span class="badge">OBRES</span> Reforma vestíbul: informació d'interès</div>
+        <div><span class="badge">INFO</span> Actualitzat certificat PRL i CAE (2025)</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="serveis">
+    <div class="container">
+      <h2>Serveis i instal·lacions</h2>
+      <div class="macro">
+        <div class="img"><img alt="CCTV" src="/images/macro-cctv.jpg" /></div>
+        <div>
+          <h3>Videovigilància amb IA</h3>
+          <p class="meta">21 càmeres · detecció d’incendis i amenaces · RGPD</p>
+          <p>Sistema mantingut per empresa homologada. Protocols d’avís i cartelleria conforme a normativa.</p>
+        </div>
+      </div>
+      <div class="macro">
+        <div>
+          <h3>Accessibilitat i mobilitat</h3>
+          <p class="meta">Rutes adaptades · rampes a soterranis · carretons</p>
+          <p>Eliminació de barreres al vestíbul, recorreguts accessibles i eines de suport per a la càrrega.</p>
+        </div>
+        <div class="img"><img alt="Rampa" src="/images/macro-rampa.jpg" /></div>
+      </div>
+      <div class="macro">
+        <div class="img"><img alt="Ascensor" src="/images/macro-ascensor.jpg" /></div>
+        <div>
+          <h3>2 ascensors</h3>
+          <p class="meta">Servei continu · de soterrani a àtic</p>
+          <p>Manteniment i inspeccions periòdiques registrades.</p>
+        </div>
+      </div>
+      <div class="macro">
+        <div>
+          <h3>Contraincendis</h3>
+          <p class="meta">Extintors · BIE (si escau) · senyalització</p>
+          <p>Revisió programada i registre d’operacions disponibles a la intranet.</p>
+        </div>
+        <div class="img"><img alt="Extintor" src="/images/macro-extintor.jpg" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificacions">
+    <div class="container">
+      <h2>Certificacions i compliment</h2>
+      <div class="grid">
+        <div class="card col-4"><h3>PRL i CAE</h3><p class="meta">Prevenció i coordinació</p><p><a class="btn ghost" href="#">Carpeta</a></p></div>
+        <div class="card col-4"><h3>RGPD / LOPDGDD</h3><p class="meta">Protecció de dades</p><p><a class="btn ghost" href="#">Carpeta</a></p></div>
+        <div class="card col-4"><h3>CCTV — Document</h3><p class="meta">EIPD / registre</p><p><a class="btn ghost" href="#">Carpeta</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projectes">
+    <div class="container">
+      <h2>Projectes d’urbanisme</h2>
+      <div class="grid">
+        <div class="card col-6"><h3>Docs oficials</h3><ul>
+          <li>Projecte «Aixamplament Carrer X» — <a href="#">PDF</a></li>
+          <li>Zona verda i arbrat — <a href="#">Memòria</a></li>
+          <li>Calendari i afectacions — <a href="#">Nota</a></li>
+        </ul></div>
+        <div class="card col-6"><h3>Impacte positiu</h3><ul>
+          <li>Accessibilitat i seguretat vianants</li>
+          <li>Reducció de soroll i pol·lució</li>
+          <li>Impuls al comerç de proximitat</li>
+        </ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="meteo">
+    <div class="container">
+      <h2>Meteorologia</h2>
+      <div class="grid">
+        <div class="card col-8" style="height:360px;">
+          <iframe src="https://embed.windy.com/embed2.html?lat=41.61&lon=2.29&zoom=9&detailLat=41.61&detailLon=2.29&width=650&height=450"
+                  style="width:100%;height:100%;border:0;border-radius:14px" loading="lazy"></iframe>
+        </div>
+        <div class="card col-4"><h3>Preferències</h3><p class="meta">Temperatura actual, previsió 7 dies, estat del cel.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ubicacio">
+    <div class="container">
+      <h2>Ubicació</h2>
+      <div class="grid">
+        <div class="card col-8" style="height:360px;">
+          <iframe src="https://www.google.com/maps?q=Girona%2096%20Granollers&output=embed"
+                  style="width:100%;height:100%;border:0;border-radius:14px" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="card col-4"><h3>Com arribar</h3><p class="meta">Transport públic, aparcament, accessos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacte">
+    <div class="container">
+      <h2>Contacte</h2>
+      <div class="grid">
+        <div class="card col-6"><h3>Correu Junta</h3><p class="meta">Comunicacions formals i incidències</p><p><a class="btn ghost" href="mailto:junta@girona96.cat">junta@girona96.cat</a></p></div>
+        <div class="card col-6"><h3>Horari</h3><p class="meta">Resposta habitual en 48 h laborables</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container cols">
+      <div><strong>GIRONA 96</strong><br/>Comunitat de Propietaris · Granollers</div>
+      <div><strong>Enllaços</strong><br/><a href="#certificacions">Certificacions</a><br/><a href="#projectes">Projectes</a></div>
+      <div><strong>Legal</strong><br/><a href="#">RGPD (resum)</a></div>
+    </div>
+  </footer>
+
+  <!-- Auto-generated dynamic sections -->
+  <section id="banners" class="banners"></section>
+  <section id="noticies" class="noticies section-padding"></section>
+  <section id="comercos" class="comercos section-padding"></section>
+  <section id="historia" class="historia section-padding"></section>
+
+  <script src="/assets/app.js"></script>
+
+</body>
+</html>

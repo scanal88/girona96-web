@@ -1,0 +1,95 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "site"
+    label: "Configuració"
+    files:
+      - file: "data/site.json"
+        label: "Paràmetres principals"
+        name: "settings"
+        format: "json"
+        fields:
+          - { label: "Correu de contacte", name: "email", widget: "string" }
+          - { label: "Imatge de portada (hero)", name: "hero", widget: "image" }
+
+  - name: "banners"
+    label: "Banners"
+    files:
+      - file: "data/banners.json"
+        label: "Llista de banners"
+        name: "banners"
+        format: "json"
+        fields:
+          - label: "Banners"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Títol", name: "title", widget: "string" }
+              - { label: "Imatge", name: "image", widget: "image" }
+              - { label: "Enllaç", name: "link", widget: "string", required: false }
+              - { label: "Inici", name: "start", widget: "datetime", required: false }
+              - { label: "Fi", name: "end", widget: "datetime", required: false }
+              - { label: "Actiu", name: "active", widget: "boolean", default: true }
+
+  - name: "noticies"
+    label: "Notícies"
+    files:
+      - file: "data/noticies.json"
+        label: "Llista de notícies"
+        name: "noticies"
+        format: "json"
+        fields:
+          - label: "Notícies"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Títol", name: "title", widget: "string" }
+              - { label: "Data", name: "date", widget: "datetime" }
+              - { label: "Resum", name: "excerpt", widget: "text", required: false }
+              - { label: "Imatge", name: "image", widget: "image", required: false }
+              - { label: "Cos (HTML/Markdown simple)", name: "body", widget: "text", required: false }
+
+  - name: "comercos"
+    label: "Comerços"
+    files:
+      - file: "data/comercos.json"
+        label: "Llista de comerços"
+        name: "comercos"
+        format: "json"
+        fields:
+          - label: "Comerços"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Nom", name: "name", widget: "string" }
+              - { label: "Descripció", name: "desc", widget: "text", required: false }
+              - { label: "Categoria", name: "category", widget: "string", required: false }
+              - { label: "Imatge", name: "image", widget: "image", required: false }
+              - { label: "Enllaç", name: "link", widget: "string", required: false }
+              - { label: "Actiu", name: "active", widget: "boolean", default: true }
+
+  - name: "historia"
+    label: "Història"
+    files:
+      - file: "data/historia.json"
+        label: "Àlbums i fotos"
+        name: "historia"
+        format: "json"
+        fields:
+          - label: "Àlbums"
+            name: "albums"
+            widget: "list"
+            fields:
+              - { label: "Títol", name: "title", widget: "string" }
+              - { label: "Descripció", name: "description", widget: "text", required: false }
+              - label: "Imatges"
+                name: "images"
+                widget: "list"
+                fields:
+                  - { label: "Imatge", name: "src", widget: "image" }
+                  - { label: "Peu de foto", name: "caption", widget: "string", required: false }
