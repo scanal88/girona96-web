@@ -1,9 +1,3 @@
-[
-  {
-    "title": "Benvinguts al nou web",
-    "date": "2024-01-01",
-    "excerpt": "Publicaci\u00f3 inicial del web de la comunitat.",
-    "image": "/images/edifici.jpg",
-    "body": ""
-  }
-]
+{
+  "items": []
+}

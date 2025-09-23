@@ -52,7 +52,7 @@ collections:
               - { label: "Data", name: "date", widget: "datetime" }
               - { label: "Resum", name: "excerpt", widget: "text", required: false }
               - { label: "Imatge", name: "image", widget: "image", required: false }
-              - { label: "Cos (HTML/Markdown simple)", name: "body", widget: "text", required: false }
+              - { label: "Cos (HTML/Markdown)", name: "body", widget: "text", required: false }
 
   - name: "comercos"
     label: "Comerços"

@@ -1,22 +1,3 @@
 {
-  "albums": [
-    {
-      "title": "Construcci\u00f3 de l\u2019edifici",
-      "description": "Selecci\u00f3 de fotos hist\u00f2riques.",
-      "images": [
-        {
-          "src": "/images/macro-cctv.jpg",
-          "caption": "Obres inicials"
-        },
-        {
-          "src": "/images/macro-rampa.jpg",
-          "caption": "Estructura"
-        },
-        {
-          "src": "/images/macro-ascensor.jpg",
-          "caption": "Fa\u00e7ana"
-        }
-      ]
-    }
-  ]
+  "albums": []
 }
